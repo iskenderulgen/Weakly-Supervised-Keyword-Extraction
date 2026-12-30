@@ -1,0 +1,33 @@
+# Tested with Python 3.11 on
+#   PyTorch 2.14.1, Transformers 5.18.0 and Datasets 4.8.5 (used for the scores in the README)
+#   PyTorch 2.16.0, Transformers 5.27.1 and Datasets 5.2.0
+
+# Core ML / NLP stack
+torch>=2.4.0
+transformers>=5.4.0
+datasets>=4.0.0
+accelerate>=1.1.0
+sentence-transformers>=6.0.0
+
+# Era-specific extraction libraries
+# Install tokenlearn separately with `pip install --no-deps tokenlearn`, since its dependency
+# list limits transformers to versions below 5.4. skeletoken and more-itertools are listed
+# here because model2vec.distill and tokenlearn need them. model2vec 0.13 needs skeletoken 0.6.
+gensim>=4.4.0
+bertopic>=0.17.1
+umap-learn>=0.5.0
+hdbscan>=0.8.40
+model2vec>=0.13.0,<0.14.0
+skeletoken>=0.6.0,<0.7.0
+more-itertools>=10.5.0
+
+# Data, evaluation, notebooks, and testing
+scikit-learn>=1.5.0
+pandas>=2.2.0
+pyarrow>=18.0.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+tabulate>=0.9.0
+jupyter>=1.0.0
+nbformat>=5.10.0
+pytest>=8.0.0
